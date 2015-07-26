@@ -1,0 +1,1 @@
+This is a User Story about how a user finds/calls up/views a specific channel and its augments.
