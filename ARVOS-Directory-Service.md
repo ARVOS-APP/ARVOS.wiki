@@ -31,7 +31,7 @@ Server response
 The server response is encoded as a JSON document.
 
 Example:
-
+> 
 # Arvos augments list example.
 # 
 # Copyright (C) 2013, Peter Graf,
