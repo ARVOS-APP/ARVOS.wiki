@@ -34,6 +34,8 @@ A client request has the following parameters:
 - **plat**, the platform of the client, iOS or android
 - **dkey**, the developer key set on the client
 
+Example:
+    http://www.arvos-app.com/directory-service?id=12345678&lat=48.1234556&lon=-90.123456&ver=1&plat=iOS
 **Server response**
 
 ***
