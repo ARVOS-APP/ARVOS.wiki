@@ -1,5 +1,10 @@
 Only **one single** instance of this service is run for ARVOS on the Web. 
 
+**Augment Data**
+
+***
+
+
 The service manages lists of available augments and their properties, such as 
 - **arvosVersion**, used so we can mix augments of different versions
 - **name**, the name of the augment
