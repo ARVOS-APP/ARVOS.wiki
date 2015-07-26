@@ -4,7 +4,6 @@ Only **one single** instance of this service is run for ARVOS on the Web.
 
 ***
 
-
 The service manages lists of available augments and their properties, such as 
 - **arvosVersion**, used so we can mix augments of different versions
 - **name**, the name of the augment
@@ -19,6 +18,10 @@ The service manages lists of available augments and their properties, such as
 
 _The developer key is used in order to allow to keep augments invisible during development. If the author sets the key, only clients that supply the same key will be able to 'see' the augment._
 
+**Client Request**
+
+***
+
 The ARVOS client applications connect to this service in order to query available augments for a given location.
 
 A client request has the following parameters:
@@ -31,7 +34,9 @@ A client request has the following parameters:
 - **plat**, the platform of the client, iOS or android
 - **dkey**, the developer key set on the client
 
-Server response
+**Server response**
+
+***
 
 The server response is encoded as a JSON document.
 
