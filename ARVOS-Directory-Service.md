@@ -12,7 +12,7 @@ The service manages lists of available augments and their properties, such as
 - **radius**, radius in meters inside which this augment is visible
 - **developerKey**, a random string that can be set by the author
 
-The developer key is used in order to allow to keep augments invisible during development. If the author sets the key, only clients that supply the same key will be able to 'see' the augment
+_The developer key is used in order to allow to keep augments invisible during development. If the author sets the key, only clients that supply the same key will be able to 'see' the augment._
 
 The ARVOS client applications connect to this service in order to query available augments for a given location.
 
