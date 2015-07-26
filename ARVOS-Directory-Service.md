@@ -10,3 +10,4 @@ The service manages lists of available augments and their properties, such as
 - **lat**, the latitude of the augment's location, e.g. 45.123456
 - **lon**, the longitude of the augment's location, e.g. 100.123456 
 - **description**, a short description of the augment
+- **radius**, radius in meters inside which this augment is visible
