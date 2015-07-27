@@ -23,6 +23,7 @@ For each channel the service manages a list of zero or more locations. If no loc
 - **alt**, the altitude of the channel's location, in meters relative to sea level (optional).
 - **radius**, radius in meters inside which this channel is visible.
 
+***
 
 **Client Request**
 
@@ -49,6 +50,7 @@ Example:
 
     http://www.arvos-app.com/directory-service?id=12345678&lat=48.123456&lon=-90.123456&ver=1&plat=iOS
 
+***
 
 **Server response**
 
