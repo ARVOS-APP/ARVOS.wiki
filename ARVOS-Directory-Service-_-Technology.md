@@ -10,6 +10,7 @@ The ARVOS Directory Service could be implemented in any of the popular web servi
 - Ease of deployment of the service is not a consideration.
 - The channel data must be stored in a way that allows efficient queries by location, channel name and author name.
 - Channel name and author name queries should allow matching of channels, e.g. a query for author name 'doe' should show all channels by 'John Doe' and by 'Jane Doe'.
+- Channel queries should use HTTP as request protocol. Query responses should be given back in JSON.
 - The data storage technology used should have zero administration overhead.
 - HTTPS must be used as protocol for the administration interface.
 - The administration interface should work on all web browsers used by the authors.
