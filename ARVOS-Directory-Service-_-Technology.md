@@ -1,4 +1,4 @@
-## Technology Considerations for the ARVOS Directory Service
+## Technology Considerations for the [ARVOS Directory Service](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service)
 
 ### Implementation
 
