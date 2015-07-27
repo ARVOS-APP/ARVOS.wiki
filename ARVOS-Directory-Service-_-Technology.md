@@ -17,6 +17,7 @@ The ARVOS Directory Service could be implemented in any of the popular web servi
 - The administration interface must allow new authors to register with ARVOS. 
 - The registration of new authors must verify the author's email by sending a registration response email before the the author's account is activated.
 - The author registration used should have zero administration overhead.
+- The author registration must not store the author's passwords in the service. Properly salted hashes to the passwords have to be used.
 - The author registration should allow the authors to reset their passwords, this process must include email verification.
 - It should be possible for authors to keep channels in 'develop mode' so that they are only visible for a selectable group of users.
 - The administration interface should provide a map interface to the authors for placing channels at specific locations.
