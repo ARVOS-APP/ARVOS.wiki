@@ -1,4 +1,4 @@
-![](http://arvos-app.com/images/arvos_logo_rgb-weiss128.png)
+![](http://arvos-app.com/images/arvos_logo_rgb-weiss64.png)
 
 **ARVOS components:**
 
