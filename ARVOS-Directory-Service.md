@@ -1,4 +1,4 @@
-![logo](http://arvos-app.com/images/arvos_logo_rgb-weiss32.png)Only **one single** instance of this service is run for [ARVOS](https://github.com/peterGraf/ARVOS/wiki) on the Web. See als the [technical considerations](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service-_-Technology)
+![logo](http://arvos-app.com/images/arvos_logo_rgb-weiss32.png)    Only **one single** instance of this service is run for [ARVOS](https://github.com/peterGraf/ARVOS/wiki) on the Web. See als the [technical considerations](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service-_-Technology)
 
 ***
 
