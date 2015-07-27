@@ -2,7 +2,7 @@ ARVOS components:
 
 - ARVOS android client 
 - ARVOS iOS client 
-- ARVOS directory server https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service
+- [ARVOS Directory Service](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service)
 - ARVOS augment server
   
 Author Stories (AS):
