@@ -1,4 +1,4 @@
-[logo](<img src="http://arvos-app.com/images/arvos_logo_rgb-weiss256.png" width=64></img>)**ARVOS components:**
+![](http://arvos-app.com/images/arvos_logo_rgb-weiss256.png)**ARVOS components:**
 
 - ARVOS android client 
 - ARVOS iOS client 
