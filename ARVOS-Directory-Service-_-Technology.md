@@ -1,3 +1,4 @@
+![logo](http://arvos-app.com/images/arvos_logo_rgb-weiss32.png)
 ## Technology Considerations for the [ARVOS Directory Service](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service)
 
 The ARVOS Directory Service could be implemented in any of the popular web service technologies, like PHP or a Java based web technology. It is run only once on the web as a central service. 
