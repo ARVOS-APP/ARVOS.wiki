@@ -2,7 +2,7 @@ Only **one single** instance of this service is run for [ARVOS](https://github.c
 
 ***
 
-**Augment Data**
+**Channel Data**
 
 ***
 
