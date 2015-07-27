@@ -1,4 +1,5 @@
-#![logo](http://arvos-app.com/images/arvos_logo_rgb-weiss64.png) ARVOS components
+##![logo](http://arvos-app.com/images/arvos_logo_rgb-weiss64.png) ARVOS
+###Components
 
 - ARVOS android client 
 - ARVOS iOS client 
