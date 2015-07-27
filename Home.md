@@ -5,3 +5,11 @@
 - [ARVOS Directory Service](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service)
 - ARVOS augment server
 
+
+***
+
+
+**User Stories:**
+- As an AR author I want to be able to create new augments and edit existing augments in this way ...
+- As a user, I want to be able to find and view a desired augment in this way ...
+
