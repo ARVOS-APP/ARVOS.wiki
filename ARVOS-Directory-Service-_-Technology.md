@@ -1,10 +1,8 @@
 ## Technology Considerations for the [ARVOS Directory Service](https://github.com/peterGraf/ARVOS/wiki/ARVOS-Directory-Service)
 
-### Implementation
-
 The ARVOS Directory Service could be implemented in any of the popular web service technologies, like PHP or a Java based web technology. It is run only once on the web as a central service. 
 
-**Requirements:**
+### Requirements
 
 - The directory service must be very fast for channel queries.
 - Ease of deployment of the service is not a consideration.
