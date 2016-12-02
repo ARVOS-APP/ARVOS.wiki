@@ -19,7 +19,7 @@ The service manages lists of available channels and their properties.
 - **developerKey**, a random string that can be set by the author (optional).
 
 
-_The developer key is used in order to allow to keep augments invisible during development. If the author sets the key, only clients that supply the same key will be able to 'see' the augment._
+_The developer key is used in order to allow to keep augments invisible during development. If the author sets the key, only clients that supply the same key will be able to 'see' the channel._
 
 For each channel the service manages a list of zero or more locations. If no location is stored for a channel at all, the channel is treated as being available globally.
 - **lat**, the latitude of the channel's location, e.g. 45.123456.
